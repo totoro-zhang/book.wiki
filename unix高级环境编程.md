@@ -50,3 +50,5 @@
      paid_t wait(int *statloc);
      paid_t waitpid(pid_t pid,int *statloc,int options);
      两个函数的返回值：若成功则返回进程ID，0，若出错返回-1
+## note
+     试验中发现，如果仅仅是除0，进程并没有退出，如果除0再赋值就会退出。
