@@ -50,5 +50,9 @@
      paid_t wait(int *statloc);
      paid_t waitpid(pid_t pid,int *statloc,int options);
      两个函数的返回值：若成功则返回进程ID，0，若出错返回-1
+## 竞争条件
+   当多个进程都企图对共享数据进行某种处理，而最后的结果又取决于进程运行的顺序时，我们认为这发生了竞争条件。
 ## note
      试验中发现，如果仅仅是除0，进程并没有退出，如果除0再赋值就会退出。
+     解析器文件也需要又执行权限，否则会执行失败，返回：13   /＊ Permission denied＊/
+     ubutun可以通过apt来安装accton命令
