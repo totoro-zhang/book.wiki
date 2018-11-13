@@ -8,3 +8,10 @@
     .进程的所有信息对该进程的所有线程都是共享的，包括可执行程序文本、程序的全局内存和堆内存、栈以及文件描述符
     .就像每个进程有一个进程ID一样，每个线程也有一个线程ID。进程ID在整个系统中是唯一的，但线程ID不同，线程
     ID只在它所属的进程环境中有效
+## 代码问题解决
+    ubuntu 下默认是没有pthread库 的   即使在编译的时候  加上 -lpthread 也不行 man不到相关函数 
+    使用下面的指令安装 就可以了
+    sudo apt-get install glibc-doc
+    sudo apt-get install manpages-posix-dev
+    -lpthread必须加在最后，例如：gcc -o 11_1 11_1.c -lpthread
+
